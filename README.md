@@ -21,7 +21,7 @@ GitHub'da bu dosyayı düzenleyip kaydedince Vercel siteyi otomatik yeniden kura
 ## Ürünleri panelden yönetmek için (Supabase)
 1. Supabase'de bir proje aç, **Panell** reposundaki `supabase/schema.sql` dosyasını SQL Editor'da çalıştır.
 2. Project Settings → API'den **Project URL** ve **anon/publishable key**'i `site.config.json` içine yaz (service_role ASLA).
-3. Aynı değerleri Panell reposundaki `site.config.json`'a da yaz. Ayrıntı: Panell README.
+3. Aynı değerleri Panell reposundaki `config.js` içine de yaz. Ayrıntı: Panell README.
 
 Bağlı değilken panel demo modunda çalışır ve siteyi **etkilemez**.
 

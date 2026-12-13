@@ -17,7 +17,7 @@
   function safeImg(u) {
     u = String(u || '').trim();
     if (!u) return '';
-    if (/^https:\/\//i.test(u)) return u;
+    if (/^(https:\/\/|http:\/\/localhost[:\/])/i.test(u)) return u;
     if (/^\/?img\//.test(u)) return u.charAt(0) === '/' ? u : '/' + u;
     return '';
   }
