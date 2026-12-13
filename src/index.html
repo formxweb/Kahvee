@@ -420,10 +420,7 @@
                             <label for="b2b-notes" class="block text-xs font-semibold text-forest mb-1.5">İlgilendiğiniz ürünler ve notunuz</label>
                             <textarea id="b2b-notes" rows="3" placeholder="Örn: Espresso 1.000 g, Filtre Kahve, Salep…" class="field"></textarea>
                         </div>
-                        <label class="flex items-start gap-2.5 text-xs text-espresso/75 leading-relaxed">
-                            <input type="checkbox" id="b2b-kvkk" required class="mt-0.5 w-4 h-4 accent-[#133022] shrink-0">
-                            <span><a href="/kvkk" target="_blank" class="underline hover:text-forest">Aydınlatma Metni</a>'ni okudum. Bilgilerimin talebimi yanıtlamak amacıyla WhatsApp üzerinden iletilmesini anlıyorum. *</span>
-                        </label>
+                        <p class="text-xs text-espresso/60 leading-relaxed">Bilgileriniz yalnızca talebinizi WhatsApp'ta yanıtlamak için kullanılır; bu sitenin sunucusunda saklanmaz.</p>
                         <p id="b2b-error" class="hidden text-xs text-iznik-red font-medium" role="alert"></p>
                         <button type="submit" class="w-full py-4 rounded-xl bg-forest text-cream hover:bg-forest-light transition font-semibold text-sm flex items-center justify-center gap-2 shadow-md">
                             <i data-lucide="send" class="w-4 h-4 text-gold-light"></i>
@@ -482,7 +479,7 @@
                         <input type="email" id="newsletter-email" required autocomplete="email" placeholder="E-posta adresiniz" class="px-4 py-2.5 rounded-xl bg-cream/10 border border-cream/15 text-sm text-white placeholder-cream/40 focus:outline-none focus:border-gold">
                         <label class="flex items-start gap-2 text-[11px] text-cream/65 leading-relaxed">
                             <input type="checkbox" id="newsletter-consent" class="mt-0.5 w-3.5 h-3.5 accent-[#C5A059] shrink-0">
-                            <span>Ticari elektronik ileti almayı kabul ediyorum. <a href="/kvkk" target="_blank" class="underline hover:text-white">Aydınlatma Metni</a></span>
+                            <span>Ticari elektronik ileti almayı kabul ediyorum.</span>
                         </label>
                         <p id="newsletter-msg" class="hidden text-[11px]" role="status"></p>
                         <button type="submit" class="py-2.5 rounded-xl bg-gold text-forest-dark font-bold text-xs uppercase tracking-wider hover:bg-gold-light transition">Abone Ol</button>
@@ -491,12 +488,6 @@
             </div>
 
             <div class="pt-8 space-y-4 text-xs text-cream/50">
-                <nav aria-label="Yasal sayfalar" class="flex flex-wrap gap-x-5 gap-y-2">
-                    <a href="/kvkk" class="hover:text-gold-light">KVKK Aydınlatma Metni</a>
-                    <a href="/gizlilik-cerez" class="hover:text-gold-light">Gizlilik ve Çerez Politikası</a>
-                    <a href="/mesafeli-satis" class="hover:text-gold-light">Ön Bilgilendirme ve Satış Koşulları</a>
-                    <a href="/iade-iptal" class="hover:text-gold-light">İptal, İade ve Teslimat</a>
-                </nav>
                 {{FOOTER_COMPANY}}
                 <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
                     <p>© {{YEAR}} VÉLORK COFFEE. Tüm hakları saklıdır.</p>
@@ -540,7 +531,7 @@
                 <input type="text" id="customer-name" autocomplete="name" placeholder="Adınız soyadınız" class="field-sm">
                 <label for="customer-address" class="sr-only">İl, ilçe ve adres</label>
                 <input type="text" id="customer-address" autocomplete="street-address" placeholder="İl / ilçe ve teslimat adresiniz" class="field-sm">
-                <p class="text-[11px] text-espresso/60 leading-relaxed">Bu bilgiler yalnızca WhatsApp mesajınızı hazırlamak için kullanılır, bu sitenin sunucusunda saklanmaz. <a href="/kvkk" target="_blank" class="underline hover:text-forest">Aydınlatma Metni</a></p>
+                <p class="text-[11px] text-espresso/60 leading-relaxed">Bu bilgiler yalnızca WhatsApp mesajınızı hazırlamak için kullanılır, bu sitenin sunucusunda saklanmaz.</p>
             </div>
 
             <div id="price-summary" class="hidden space-y-1.5 text-sm">

@@ -305,7 +305,6 @@
     err.classList.add('hidden');
     if (!name || !company || !phone) { err.textContent = 'Lütfen ad soyad, işletme adı ve telefon alanlarını doldurun.'; err.classList.remove('hidden'); return; }
     if (phone.replace(/\D/g, '').length < 10) { err.textContent = 'Telefon numarası eksik görünüyor.'; err.classList.remove('hidden'); return; }
-    if (!$('b2b-kvkk').checked) { err.textContent = 'Devam etmek için Aydınlatma Metni’ni okuduğunuzu onaylayın.'; err.classList.remove('hidden'); return; }
     var notes = $('b2b-notes').value.trim();
     var m = 'Merhaba VÉLORK Coffee, işletmemiz için toptan fiyat teklifi almak istiyoruz:\n\n• Yetkili: ' + name + '\n• İşletme: ' + company + '\n• Telefon: ' + phone + '\n• Tahmini tüketim: ' + $('b2b-volume').value + (notes ? '\n• Not: ' + notes : '');
     openWA(m);

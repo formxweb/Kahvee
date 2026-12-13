@@ -102,7 +102,7 @@ function fillLegal(html) {
 const updated = new Date().toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' });
 const layout = rd(path.join(SRC, 'layout.html'));
 const pageList = [];
-for (const f of fs.readdirSync(path.join(SRC, 'pages'))) {
+for (const f of (fs.existsSync(path.join(SRC, 'pages')) ? fs.readdirSync(path.join(SRC, 'pages')) : [])) {
   const slug = f.replace('.html', '');
   let body = rd(path.join(SRC, 'pages', f));
   const title = body.match(/<!--title: (.*?)-->/)[1], desc = body.match(/<!--desc: (.*?)-->/)[1];
