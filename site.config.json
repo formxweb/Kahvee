@@ -19,8 +19,8 @@
   },
   "_company_not": "Yasal sayfalar ve footer bu bilgilerle dolar. Müşterinin (VÉLORK) gerçek ticari bilgileri girilmeden site yayına alınmamalı. Boş kalan alanlar sayfada sarı uyarı olarak görünür.",
   "supabase": {
-    "url": "",
-    "anonKey": ""
+    "url": "https://onbzklqijiyqwhxeuaof.supabase.co",
+    "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9uYnprbHFpaml5cXdoeGV1YW9mIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNjI2MjAsImV4cCI6MjExMjczODYyMH0._FVkR15Ov1WMNVJjAqZRcx8HPth5HuH_OPD1SgnLVfc"
   },
   "_supabase_not": "Panel ile ortak veritabanı. Boşken site gömülü örnek ürünlerle çalışır, panel değişiklikleri siteye yansımaz. anonKey herkese açık (publishable) anahtardır; service_role KESİNLİKLE yazılmaz.",
   "shop": {
