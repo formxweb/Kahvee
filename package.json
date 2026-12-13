@@ -1,0 +1,17 @@
+{
+  "name": "velork-coffee-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VÉLORK Coffee vitrin sitesi (statik, Vercel)",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js && npx --yes serve dist -l 8123"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "5.1.1",
+    "@fontsource/cormorant-garamond": "5.1.1",
+    "lucide-static": "0.468.0",
+    "tailwindcss": "3.4.17"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_not": "Bu dosya sitenin tek ayar dosyasıdır. Değiştirip GitHub'a kaydedince Vercel siteyi otomatik yeniden kurar.",
+  "domain": "",
+  "_domain_not": "Alan adı alınınca buraya yaz: https://ornek.com  (sonunda / olmasın). Boşken site arama motorlarına KAPALIDIR (noindex).",
+  "brand": "VÉLORK Coffee",
+  "whatsapp": "905458830657",
+  "phoneDisplay": "0545 883 06 57",
+  "instagram": "velorkcoffee",
+  "trendyolUrl": "https://ty.gl/bu2b64kxs3c3r",
+  "company": {
+    "legalName": "",
+    "tradeType": "",
+    "taxOffice": "",
+    "taxNo": "",
+    "mersis": "",
+    "address": "",
+    "email": "",
+    "kep": ""
+  },
+  "_company_not": "Yasal sayfalar ve footer bu bilgilerle dolar. Müşterinin (VÉLORK) gerçek ticari bilgileri girilmeden site yayına alınmamalı. Boş kalan alanlar sayfada sarı uyarı olarak görünür.",
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  },
+  "_supabase_not": "Panel ile ortak veritabanı. Boşken site gömülü örnek ürünlerle çalışır, panel değişiklikleri siteye yansımaz. anonKey herkese açık (publishable) anahtardır; service_role KESİNLİKLE yazılmaz.",
+  "shop": {
+    "paymentMethods": "",
+    "deliveryDays": ""
+  },
+  "_shop_not": "Satış koşulları sayfalarında kullanılır. paymentMethods örn: \"havale/EFT\", deliveryDays örn: \"2-4\". Boş kalırsa sayfada sarı uyarı görünür."
+}

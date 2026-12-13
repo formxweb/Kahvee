@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-padding-top: 5rem; }
+  body { background-color: #F5F0E6; color: #241A15; font-family: 'Plus Jakarta Sans Variable', system-ui, sans-serif; overflow-x: hidden; }
+  .font-serif, .velork-logo-text { font-variant-numeric: lining-nums; }
+  :focus-visible { outline: 2px solid #C5A059; outline-offset: 2px; }
+}
+
+@layer components {
+  .velork-logo-text { font-family: 'Cormorant Garamond', Georgia, serif; letter-spacing: 0.14em; }
+  .paper-texture { background-image: radial-gradient(rgba(19, 48, 34, 0.04) 1px, transparent 0); background-size: 24px 24px; }
+
+  .nav-link { @apply hover:text-forest transition relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold hover:after:w-full after:transition-all; }
+  .mobile-nav-link { @apply block py-3 text-base font-medium text-forest border-b border-forest/5; }
+
+  .field { @apply w-full px-4 py-3 rounded-xl bg-white border border-forest/15 text-sm focus:outline-none focus:border-forest; }
+  .field-sm { @apply w-full px-3 py-2 rounded-lg bg-cream-light border border-forest/15 text-xs focus:outline-none focus:border-forest; }
+
+  .quiz-choice { @apply text-left p-4 rounded-2xl border border-cream/15 hover:border-gold hover:bg-forest-light/60 transition flex items-start gap-3.5; }
+  .quiz-ico { @apply w-10 h-10 rounded-xl bg-gold/15 text-gold flex items-center justify-center shrink-0 group-hover:bg-gold group-hover:text-forest-dark transition; }
+
+  .option-pill.active { background-color: #133022; color: #F5F0E6; border-color: #133022; }
+  .brew-tab-btn { @apply bg-cream text-forest border border-forest/15 hover:border-forest; }
+  .brew-tab-btn[aria-selected="true"] { @apply bg-forest text-cream border-transparent; }
+  .brew-tab-btn i { @apply text-gold-dark; }
+  .brew-tab-btn[aria-selected="true"] i { @apply text-gold-light; }
+}
+
+@keyframes steamRise { 0% { transform: translateY(0) scale(1); opacity: 0; } 40% { opacity: 0.45; } 100% { transform: translateY(-6px) scale(1.25); opacity: 0; } }
+.steam-1 { animation: steamRise 3.5s infinite ease-out; }
+.steam-2 { animation: steamRise 3.5s infinite ease-out 1.2s; }
+.steam-3 { animation: steamRise 3.5s infinite ease-out 2.4s; }
+
+@keyframes slideUpFade { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.toast-enter { animation: slideUpFade 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #F5F0E6; }
+::-webkit-scrollbar-thumb { background: #133022; border-radius: 4px; }
+
+.legal h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 1.5rem; color: #133022; margin: 2rem 0 .6rem; }
+.legal p, .legal li { font-size: .95rem; line-height: 1.75; color: rgba(36,26,21,.85); }
+.legal p { margin: .6rem 0; }
+.legal ul { list-style: disc; padding-left: 1.4rem; margin: .6rem 0; }
+.legal a { text-decoration: underline; color: #133022; }
+.legal table { width: 100%; border-collapse: collapse; margin: .8rem 0; font-size: .85rem; }
+.legal th, .legal td { border: 1px solid rgba(19,48,34,.15); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+.legal th { background: #EAE1D0; color: #133022; }
+.legal .todo { background: #fff3b0; color: #5b4a00; padding: 0 .3rem; border-radius: 4px; font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

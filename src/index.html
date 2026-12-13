@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VÉLORK Coffee — The Art of Blending | Nitelikli Kahve & Toptan Tedarik</title>
+    <meta name="description" content="VÉLORK Coffee: espresso, filtre kahve, Türk kahvesi, sıcak çikolata, salep ve bitki çayları. 250 g, 500 g ve 1.000 g seçenekleriyle perakende ve toptan sipariş.">
+    {{ROBOTS_META}}
+    {{CANONICAL}}
+    <meta name="theme-color" content="#133022">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="VÉLORK Coffee">
+    <meta property="og:title" content="VÉLORK Coffee — The Art of Blending">
+    <meta property="og:description" content="İyi kahve içmek için kahve uzmanı olmanız gerekmiyor. Perakende ve toptan sipariş için WhatsApp'tan yazın.">
+    {{OG_URL}}
+    {{OG_IMAGE}}
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="preload" href="/fonts/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/site.css">
+
+    <script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body class="antialiased selection:bg-forest selection:text-cream">
+    <a href="#icerik" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-forest focus:text-cream focus:px-4 focus:py-2 focus:rounded-lg">İçeriğe geç</a>
+
+    <!-- 1. DUYURU ÇUBUĞU -->
+    <div class="bg-forest-dark text-cream/90 text-xs sm:text-sm py-2.5 px-4 border-b border-gold/20 relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center">
+            <div class="flex items-center gap-2 tracking-wide">
+                <span class="inline-block w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+                <span id="announcement-text">Perakende & Toptan Satış • Fiyat ve sipariş için WhatsApp</span>
+            </div>
+            <a href="https://wa.me/{{WA}}?text=Merhaba%20V%C3%89LORK%20Coffee%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-gold-light hover:text-white transition font-medium">
+                <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                <span>WhatsApp: <strong>{{PHONE}}</strong></span>
+            </a>
+        </div>
+    </div>
+
+    <!-- 2. NAVİGASYON -->
+    <header id="navbar" class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-forest/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <button id="mobile-menu-btn" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2.5 rounded-xl text-forest hover:bg-forest/5 transition">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+
+                <a href="#top" class="flex flex-col items-center lg:items-start group" aria-label="VÉLORK Coffee ana sayfa">
+                    <span class="velork-logo-text text-2xl sm:text-3xl font-bold text-forest tracking-[0.16em] leading-none group-hover:text-forest-light transition">VÉLORK</span>
+                    <span class="text-[10px] sm:text-[11px] font-medium tracking-[0.42em] text-gold-dark uppercase mt-1 pl-0.5">COFFEE</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-espresso/85" aria-label="Ana menü">
+                    <a href="#top" class="nav-link">Ana Sayfa</a>
+                    <a href="#koleksiyon" data-go-filter="kahve" class="nav-link">Kahveler</a>
+                    <a href="#koleksiyon" data-go-filter="sicak" class="nav-link">Sıcak İçecekler</a>
+                    <a href="#koleksiyon" data-go-filter="bitki" class="nav-link">Bitki Çayları</a>
+                    <a href="#hakkimizda" class="nav-link">Hakkımızda</a>
+                    <a href="#toptan-satis" class="nav-link">Toptan Satış</a>
+                    <a href="#iletisim" class="nav-link">İletişim</a>
+                </nav>
+
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <a href="https://wa.me/{{WA}}?text=Merhaba%20V%C3%89LORK%20Coffee%2C%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener noreferrer"
+                       class="hidden xl:inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-forest/20 text-forest hover:bg-forest hover:text-cream transition text-xs font-semibold tracking-wide">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-gold-dark"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <button id="open-cart-btn" aria-label="Sipariş listesini aç" class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-forest text-cream hover:bg-forest-light transition shadow-sm">
+                        <i data-lucide="shopping-bag" class="w-4 h-4 text-gold-light"></i>
+                        <span class="text-xs font-semibold hidden sm:inline">Sipariş Listem</span>
+                        <span id="cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-bold rounded-full bg-gold text-forest-dark">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-cream-light border-b border-forest/10 px-6 py-5 space-y-1">
+            <a href="#top" class="mobile-nav-link">Ana Sayfa</a>
+            <a href="#koleksiyon" data-go-filter="kahve" class="mobile-nav-link">Kahveler</a>
+            <a href="#koleksiyon" data-go-filter="sicak" class="mobile-nav-link">Sıcak İçecekler</a>
+            <a href="#koleksiyon" data-go-filter="bitki" class="mobile-nav-link">Bitki Çayları</a>
+            <a href="#hakkimizda" class="mobile-nav-link">Hakkımızda</a>
+            <a href="#toptan-satis" class="mobile-nav-link">Toptan Satış</a>
+            <a href="#iletisim" class="mobile-nav-link">İletişim</a>
+            <div class="pt-3">
+                <a href="https://wa.me/{{WA}}" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-forest text-cream text-sm font-semibold">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-gold"></i>
+                    WhatsApp ile Sipariş
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="icerik">
+    <!-- 3. HERO -->
+    <section id="top" class="relative overflow-hidden paper-texture pt-8 pb-16 lg:py-24 border-b border-forest/10">
+        <div class="absolute top-0 right-0 w-[550px] h-[550px] bg-forest/[0.04] rounded-full blur-3xl -translate-y-1/3 translate-x-1/4 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gold/[0.08] rounded-full blur-3xl translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <p class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-forest/5 border border-forest/15 text-forest text-xs font-semibold tracking-[0.2em] uppercase">
+                        <span class="w-2 h-2 rounded-full bg-gold"></span>
+                        The Art of Blending
+                    </p>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-forest leading-[1.12] tracking-tight">
+                        İyi kahve içmek için <br class="hidden sm:inline">
+                        <span class="italic font-normal text-gold-dark">kahve uzmanı</span> olmanız gerekmiyor.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-espresso/80 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        İtalyan göl kıyısı zarafetinden ilham alan harmanlarımız ve İznik çini estetiğiyle buluşan Türk kahvemizle her yudumda kusursuz bir mola yaratın.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#koleksiyon" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-forest text-cream hover:bg-forest-light transition font-semibold text-sm tracking-wide shadow-luxury">
+                            <span>Koleksiyonu Keşfet</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-gold-light"></i>
+                        </a>
+                        <a href="#toptan-satis" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-cream-light border border-forest/25 text-forest hover:border-forest hover:bg-forest/5 transition font-semibold text-sm tracking-wide">
+                            <i data-lucide="building-2" class="w-4 h-4 text-gold-dark"></i>
+                            <span>Toptan Teklif Al</span>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-forest/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-forest">6</p>
+                            <p class="text-xs text-espresso/70 mt-0.5">Kahve, çikolata, salep ve bitki çayı kategorisi</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-forest">250 g</p>
+                            <p class="text-xs text-espresso/70 mt-0.5">500 g ve 1.000 g seçenekleri</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-forest">B2C & B2B</p>
+                            <p class="text-xs text-espresso/70 mt-0.5">Perakende ve toptan satış</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-lg">
+                        <div class="w-72 sm:w-80 h-[420px] sm:h-[480px] bg-forest rounded-t-full mx-auto relative shadow-2xl border border-gold/30 p-3">
+                            <div class="relative w-full h-full rounded-t-full overflow-hidden">
+                                <img src="/img/hero.jpg" width="1000" height="1237" alt="Gözleri VÉLORK yazılı bantla kapalı bir heykel, elinde espresso fincanı" fetchpriority="high"
+                                     class="w-full h-full object-cover" style="object-position: 30% 40%">
+                                <div class="absolute inset-0 rounded-t-full ring-1 ring-inset ring-gold/40 pointer-events-none"></div>
+                            </div>
+                        </div>
+
+                        <div class="absolute -bottom-4 left-2 sm:left-4 bg-cream-light/95 backdrop-blur-md p-3.5 rounded-2xl shadow-xl border border-forest/15 flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-forest flex items-center justify-center">
+                                <svg class="w-6 h-6 text-gold-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                                    <line x1="6" y1="2" x2="6" y2="4" class="steam-1"/>
+                                    <line x1="10" y1="2" x2="10" y2="4" class="steam-2"/>
+                                    <line x1="14" y1="2" x2="14" y2="4" class="steam-3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-forest">Güzel bir kahve molası</p>
+                                <p class="text-[11px] text-espresso/70">Signature Series Nº 001</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. KOLEKSİYON -->
+    <section id="koleksiyon" class="py-20 lg:py-28 bg-cream-light scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold tracking-[0.25em] text-gold-dark uppercase">Koleksiyon</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-forest mt-2">Özenle Hazırlanmış Seçki</h2>
+                <p class="text-sm sm:text-base text-espresso/75 mt-3 leading-relaxed">
+                    Gramaj ve öğütme tercihinizi seçip sipariş listenize ekleyin; fiyat ve teslimat bilgisini WhatsApp'tan birlikte netleştirelim.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-2 mt-7" id="category-filters" role="group" aria-label="Kategori filtresi"></div>
+            </div>
+
+            <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 lg:gap-10" aria-live="polite">
+                <p class="col-span-full text-center text-sm text-espresso/60 py-10">Ürünler yükleniyor…</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. KAHVE ASİSTANI -->
+    <section id="kahve-asistani" class="py-20 bg-forest text-cream relative overflow-hidden scroll-mt-20">
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#C5A059 1px, transparent 1px); background-size: 28px 28px;"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-gold/20 text-gold-light text-xs font-semibold tracking-[0.2em] uppercase mb-3">Kişisel Kahve Rehberi</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Hangi VÉLORK Sana Uygun?</h2>
+                <p class="text-sm sm:text-base text-cream/80 mt-2">İki soruda ekipmanınıza ve damak tadınıza uygun olanı bulalım.</p>
+            </div>
+
+            <div class="bg-forest-dark/80 backdrop-blur-md border border-gold/25 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div id="quiz-container">
+                    <div id="quiz-step-1" class="space-y-6">
+                        <div class="flex items-center justify-between text-xs text-gold-light font-semibold uppercase tracking-widest">
+                            <span>Adım 1 / 2</span><span>Demleme ekipmanınız</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl text-white">Kahvenizi genellikle nasıl hazırlıyorsunuz?</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <button type="button" data-quiz-equip="espresso" class="quiz-choice group">
+                                <span class="quiz-ico"><i data-lucide="coffee" class="w-5 h-5"></i></span>
+                                <span><span class="block font-semibold text-white">Espresso Makinesi / Moka Pot</span><span class="block text-xs text-cream/70 mt-0.5">Yoğun gövdeli, kremalı espresso veya sütlü kahveler</span></span>
+                            </button>
+                            <button type="button" data-quiz-equip="filtre" class="quiz-choice group">
+                                <span class="quiz-ico"><i data-lucide="droplets" class="w-5 h-5"></i></span>
+                                <span><span class="block font-semibold text-white">V60 / Filtre Makinesi / French Press</span><span class="block text-xs text-cream/70 mt-0.5">Berrak, aromatik ve gün boyu keyifli içim</span></span>
+                            </button>
+                            <button type="button" data-quiz-equip="turk" class="quiz-choice group">
+                                <span class="quiz-ico"><i data-lucide="flame" class="w-5 h-5"></i></span>
+                                <span><span class="block font-semibold text-white">Cezve / Türk Kahvesi Makinesi</span><span class="block text-xs text-cream/70 mt-0.5">Bol köpüklü, geleneksel kadifemsi doku</span></span>
+                            </button>
+                            <button type="button" data-quiz-equip="all" class="quiz-choice group">
+                                <span class="quiz-ico"><i data-lucide="sparkles" class="w-5 h-5"></i></span>
+                                <span><span class="block font-semibold text-white">Hepsini Denemek İstiyorum</span><span class="block text-xs text-cream/70 mt-0.5">Farklı saatlerde farklı demleme ritüelleri</span></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="quiz-step-2" class="hidden space-y-6">
+                        <div class="flex items-center justify-between text-xs text-gold-light font-semibold uppercase tracking-widest">
+                            <button type="button" data-quiz-reset class="inline-flex items-center gap-1 hover:text-white"><i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Geri dön</button>
+                            <span>Adım 2 / 2 • Damak tadınız</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl text-white">Fincanınızda hangi notaları hissetmek istersiniz?</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                            <button type="button" data-quiz-taste="bold" class="p-4 rounded-2xl border border-cream/15 hover:border-gold hover:bg-forest-light/60 transition text-left">
+                                <span class="text-gold text-xs font-bold uppercase tracking-wider">Yoğun & Dolgun</span>
+                                <span class="block font-semibold text-white mt-1">Bitter Çikolata & Fındık</span>
+                                <span class="block text-xs text-cream/70 mt-1">Düşük asidite, kalıcı bitiş</span>
+                            </button>
+                            <button type="button" data-quiz-taste="balanced" class="p-4 rounded-2xl border border-cream/15 hover:border-gold hover:bg-forest-light/60 transition text-left">
+                                <span class="text-gold text-xs font-bold uppercase tracking-wider">Dengeli & Meyvemsi</span>
+                                <span class="block font-semibold text-white mt-1">Karamel & Kırmızı Meyveler</span>
+                                <span class="block text-xs text-cream/70 mt-1">Yumuşak içim, tatlı aroma</span>
+                            </button>
+                            <button type="button" data-quiz-taste="traditional" class="p-4 rounded-2xl border border-cream/15 hover:border-gold hover:bg-forest-light/60 transition text-left">
+                                <span class="text-gold text-xs font-bold uppercase tracking-wider">Geleneksel & Baharatlı</span>
+                                <span class="block font-semibold text-white mt-1">Kakao & Kakule Esintisi</span>
+                                <span class="block text-xs text-cream/70 mt-1">Kadifemsi gövde, bol köpük</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="quiz-result" class="hidden" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. HAKKIMIZDA -->
+    <section id="hakkimizda" class="py-20 lg:py-28 paper-texture border-b border-forest/10 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+                <div class="lg:col-span-5">
+                    <div class="bg-forest rounded-3xl p-8 sm:p-10 text-cream relative overflow-hidden shadow-luxury border border-gold/30">
+                        <div class="absolute top-0 right-0 w-40 h-40 bg-gold/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                        <p class="text-xs tracking-[0.25em] text-gold-light uppercase font-semibold">VÉLORK Manifestosu</p>
+                        <blockquote class="font-serif italic text-2xl sm:text-3xl text-white leading-snug mt-4">
+                            “İyi kahve içmek için kahve uzmanı olmanız gerekmiyor.”
+                        </blockquote>
+                        <div class="w-16 h-0.5 bg-gold my-6"></div>
+                        <p class="text-sm text-cream/85 leading-relaxed">
+                            Biz karmaşık terimlerin değil, sabahın ilk ışığında fincanınızdan yükselen o huzurlu kokunun peşindeyiz. İtalyan göl kıyılarının dingin estetiğini ve Türk misafirperverliğinin köklü zarafetini aynı çatı altında buluşturduk.
+                        </p>
+                        <div class="mt-8 pt-6 border-t border-cream/15 flex items-center justify-between text-xs text-cream/80">
+                            <div><span class="block text-gold-light font-semibold">Signature Series</span><span>İtalyan göl kıyısı zarafeti</span></div>
+                            <div class="h-8 w-[1px] bg-cream/15"></div>
+                            <div class="text-right"><span class="block text-gold-light font-semibold">Geleneksel Seri</span><span>İznik çini sanatı</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-8">
+                    <div>
+                        <span class="text-xs font-bold tracking-[0.25em] text-gold-dark uppercase">Hakkımızda</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2">Harmanlama Sanatı & Zahmetsiz Kusursuzluk</h2>
+                        <p class="text-espresso/80 mt-3 leading-relaxed">
+                            Evinizde ya da işletmenizde hangi ekipmanı kullanırsanız kullanın, tutarlı bir fincan almanız için ürünlerimizi demleme yöntemine göre seçip ayrı gramajlarda sunuyoruz.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <div class="bg-cream-light p-6 rounded-2xl border border-forest/10 shadow-card">
+                            <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center mb-4"><i data-lucide="layers" class="w-5 h-5"></i></div>
+                            <h3 class="font-serif text-xl font-bold text-forest">Özenli Seçki</h3>
+                            <p class="text-xs sm:text-sm text-espresso/75 mt-2 leading-relaxed">Kahveden bitki çayına altı kategoride, her damak zevkine uygun ürünler.</p>
+                        </div>
+                        <div class="bg-cream-light p-6 rounded-2xl border border-forest/10 shadow-card">
+                            <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center mb-4"><i data-lucide="heart-handshake" class="w-5 h-5"></i></div>
+                            <h3 class="font-serif text-xl font-bold text-forest">Kolay Demleme</h3>
+                            <p class="text-xs sm:text-sm text-espresso/75 mt-2 leading-relaxed">Ekipmanınıza uygun öğütme seçenekleri ve adım adım demleme rehberi.</p>
+                        </div>
+                        <div class="bg-cream-light p-6 rounded-2xl border border-forest/10 shadow-card">
+                            <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center mb-4"><i data-lucide="package" class="w-5 h-5"></i></div>
+                            <h3 class="font-serif text-xl font-bold text-forest">Her İhtiyaca Gramaj</h3>
+                            <p class="text-xs sm:text-sm text-espresso/75 mt-2 leading-relaxed">Evde 250 g ile başlayın; işletmeler için 500 g ve 1.000 g seçenekleri.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        <img src="/img/extra-overhead.jpg" width="900" height="1112" loading="lazy" decoding="async" alt="Espresso fincanları ve portafiltreler" class="w-full h-40 sm:h-44 object-cover rounded-2xl border border-forest/10">
+                        <img src="/img/extra-moka.jpg" width="900" height="1031" loading="lazy" decoding="async" alt="Moka pot yanında espresso fincanı" class="w-full h-40 sm:h-44 object-cover rounded-2xl border border-forest/10">
+                        <img src="/img/extra-pouch.jpg" width="900" height="1012" loading="lazy" decoding="async" alt="Göl kenarında VÉLORK paketi taşıyan kişi" class="w-full h-40 sm:h-44 object-cover rounded-2xl border border-forest/10">
+                        <img src="/img/about.jpg" width="900" height="837" loading="lazy" decoding="async" alt="Mutfak tezgâhında VÉLORK Espresso paketi" class="w-full h-40 sm:h-44 object-cover rounded-2xl border border-forest/10">
+                    </div>
+                    <p class="text-xs text-espresso/60">Daha fazlası için <a href="https://instagram.com/{{IG}}" target="_blank" rel="noopener noreferrer" class="underline hover:text-forest">@{{IG}}</a> hesabımızı takip edin.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. DEMLEME REHBERİ -->
+    <section id="demleme-rehberi" class="py-20 lg:py-24 bg-cream-light border-b border-forest/10 scroll-mt-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-[0.25em] text-gold-dark uppercase">Demleme İpuçları</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2">Kusursuz Fincan İçin Demleme Rehberi</h2>
+                <p class="text-sm sm:text-base text-espresso/75 mt-2">Genel demleme önerileridir; ekipmanınıza ve damak tadınıza göre ayarlayabilirsiniz.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-8" role="tablist" aria-label="Demleme yöntemi">
+                <button type="button" role="tab" data-brew="espresso" id="tab-btn-espresso" class="brew-tab-btn px-6 py-3 rounded-full text-sm font-semibold transition flex items-center gap-2"><i data-lucide="coffee" class="w-4 h-4"></i><span>Espresso & Moka Pot</span></button>
+                <button type="button" role="tab" data-brew="filtre" id="tab-btn-filtre" class="brew-tab-btn px-6 py-3 rounded-full text-sm font-semibold transition flex items-center gap-2"><i data-lucide="droplets" class="w-4 h-4"></i><span>Filtre Kahve (V60 / Makine)</span></button>
+                <button type="button" role="tab" data-brew="turk" id="tab-btn-turk" class="brew-tab-btn px-6 py-3 rounded-full text-sm font-semibold transition flex items-center gap-2"><i data-lucide="flame" class="w-4 h-4"></i><span>Geleneksel Türk Kahvesi</span></button>
+            </div>
+
+            <div id="brew-tab-content" role="tabpanel" class="bg-cream rounded-3xl p-6 sm:p-10 border border-forest/15 shadow-card"></div>
+        </div>
+    </section>
+
+    <!-- 8. TOPTAN SATIŞ -->
+    <section id="toptan-satis" class="py-20 lg:py-28 paper-texture scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-forest rounded-3xl overflow-hidden shadow-luxury border border-gold/30 grid grid-cols-1 lg:grid-cols-12">
+
+                <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 text-cream flex flex-col justify-between">
+                    <div>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/20 text-gold-light text-xs font-semibold tracking-[0.2em] uppercase">
+                            <i data-lucide="award" class="w-3.5 h-3.5"></i> Kurumsal Tedarik
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-4 leading-tight">İşletmeniz İçin Toptan Kahve ve İçecek Çözümleri</h2>
+                        <p class="text-sm sm:text-base text-cream/80 mt-4 leading-relaxed">
+                            Kafeler, restoranlar, oteller ve ofisler için 500 g ve 1.000 g paketlerle toptan tedarik. Fiyat teklifi için formu doldurun ya da doğrudan yazın.
+                        </p>
+                        <ul class="space-y-3.5 mt-8 text-sm">
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-gold/20 text-gold-light flex items-center justify-center shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><span>İşletme paketlerinde toptan fiyatlandırma</span></li>
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-gold/20 text-gold-light flex items-center justify-center shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><span>Kahve, sıcak içecek ve bitki çayı seçenekleri</span></li>
+                            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-gold/20 text-gold-light flex items-center justify-center shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><span>Teklif, WhatsApp üzerinden hızlıca iletilir</span></li>
+                        </ul>
+                    </div>
+                    <div class="mt-10 pt-6 border-t border-cream/15 flex flex-wrap items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs text-cream/60 uppercase tracking-wider">Doğrudan toptan iletişim</p>
+                            <p class="text-lg font-serif font-semibold text-gold-light">{{PHONE}}</p>
+                        </div>
+                        <a href="https://wa.me/{{WA}}?text=Merhaba%20V%C3%89LORK%20Coffee%2C%20i%C5%9Fletmemiz%20i%C3%A7in%20toptan%20tedarik%20hakk%C4%B1nda%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gold text-forest-dark font-bold text-xs uppercase tracking-wider hover:bg-gold-light transition">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp'tan yazın
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 bg-cream-light p-8 sm:p-12 lg:p-14">
+                    <h3 class="font-serif text-2xl font-bold text-forest">Toptan Fiyat & Numune Talebi</h3>
+                    <p class="text-xs sm:text-sm text-espresso/70 mt-1 mb-6">Formu doldurun; talebiniz hazır bir WhatsApp mesajı olarak açılır, siz gönder tuşuna basarsınız.</p>
+
+                    <form id="b2b-form" class="space-y-4" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="b2b-name" class="block text-xs font-semibold text-forest mb-1.5">Yetkili adı soyadı *</label>
+                                <input type="text" id="b2b-name" required autocomplete="name" class="field">
+                            </div>
+                            <div>
+                                <label for="b2b-company" class="block text-xs font-semibold text-forest mb-1.5">İşletme adı *</label>
+                                <input type="text" id="b2b-company" required autocomplete="organization" class="field">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="b2b-phone" class="block text-xs font-semibold text-forest mb-1.5">Telefon *</label>
+                                <input type="tel" id="b2b-phone" required autocomplete="tel" inputmode="tel" placeholder="05XX XXX XX XX" class="field">
+                            </div>
+                            <div>
+                                <label for="b2b-volume" class="block text-xs font-semibold text-forest mb-1.5">Aylık tahmini tüketim</label>
+                                <select id="b2b-volume" class="field">
+                                    <option value="5 - 15 kg / ay">5 - 15 kg / ay (ofis, butik kafe)</option>
+                                    <option value="15 - 50 kg / ay">15 - 50 kg / ay (kafe, restoran)</option>
+                                    <option value="50+ kg / ay">50+ kg / ay (otel, zincir işletme)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="b2b-notes" class="block text-xs font-semibold text-forest mb-1.5">İlgilendiğiniz ürünler ve notunuz</label>
+                            <textarea id="b2b-notes" rows="3" placeholder="Örn: Espresso 1.000 g, Filtre Kahve, Salep…" class="field"></textarea>
+                        </div>
+                        <label class="flex items-start gap-2.5 text-xs text-espresso/75 leading-relaxed">
+                            <input type="checkbox" id="b2b-kvkk" required class="mt-0.5 w-4 h-4 accent-[#133022] shrink-0">
+                            <span><a href="/kvkk" target="_blank" class="underline hover:text-forest">Aydınlatma Metni</a>'ni okudum. Bilgilerimin talebimi yanıtlamak amacıyla WhatsApp üzerinden iletilmesini anlıyorum. *</span>
+                        </label>
+                        <p id="b2b-error" class="hidden text-xs text-iznik-red font-medium" role="alert"></p>
+                        <button type="submit" class="w-full py-4 rounded-xl bg-forest text-cream hover:bg-forest-light transition font-semibold text-sm flex items-center justify-center gap-2 shadow-md">
+                            <i data-lucide="send" class="w-4 h-4 text-gold-light"></i>
+                            <span>WhatsApp'ta Teklif İste</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer id="iletisim" class="bg-forest-dark text-cream/85 pt-16 pb-10 border-t border-gold/20 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="footer-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-cream/10">
+
+                <div class="lg:col-span-4 space-y-4">
+                    <div>
+                        <span class="velork-logo-text text-3xl font-bold text-white tracking-[0.16em] block">VÉLORK</span>
+                        <span class="text-[11px] tracking-[0.42em] text-gold uppercase">COFFEE</span>
+                    </div>
+                    <p class="text-sm text-cream/70 leading-relaxed max-w-sm">The Art of Blending — İyi kahve içmek için kahve uzmanı olmanız gerekmiyor. Perakende ve toptan sipariş.</p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://instagram.com/{{IG}}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-cream/10 hover:bg-gold hover:text-forest-dark flex items-center justify-center transition"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                        <a href="https://wa.me/{{WA}}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-cream/10 hover:bg-gold hover:text-forest-dark flex items-center justify-center transition"><i data-lucide="message-circle" class="w-4 h-4"></i></a>
+                        {{TRENDYOL_BTN}}
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 space-y-3">
+                    <h4 class="font-serif text-lg font-semibold text-white">Keşfet</h4>
+                    <ul class="space-y-2 text-sm text-cream/70">
+                        <li><a href="#koleksiyon" data-go-filter="all" class="hover:text-gold-light transition">Tüm Ürünler</a></li>
+                        <li><a href="#kahve-asistani" class="hover:text-gold-light transition">Kahve Asistanı</a></li>
+                        <li><a href="#hakkimizda" class="hover:text-gold-light transition">Hakkımızda</a></li>
+                        <li><a href="#demleme-rehberi" class="hover:text-gold-light transition">Demleme Rehberi</a></li>
+                        <li><a href="#toptan-satis" class="hover:text-gold-light transition">Toptan Satış</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-serif text-lg font-semibold text-white">İletişim & Sipariş</h4>
+                    <ul class="space-y-2.5 text-sm text-cream/70">
+                        <li class="flex items-center gap-2.5"><i data-lucide="phone" class="w-4 h-4 text-gold shrink-0"></i><a href="https://wa.me/{{WA}}" target="_blank" rel="noopener noreferrer" class="hover:text-white">{{PHONE}} (WhatsApp)</a></li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="instagram" class="w-4 h-4 text-gold shrink-0"></i><a href="https://instagram.com/{{IG}}" target="_blank" rel="noopener noreferrer" class="hover:text-white">@{{IG}}</a></li>
+                        {{FOOTER_EMAIL}}
+                    </ul>
+                </div>
+
+                <div id="newsletter-block" class="hidden lg:col-span-3 space-y-3">
+                    <h4 class="font-serif text-lg font-semibold text-white">Kahve Molası Bülteni</h4>
+                    <p class="text-xs text-cream/70 leading-relaxed">Yeni ürünlerden ve duyurulardan haberdar olun.</p>
+                    <form id="newsletter-form" class="flex flex-col gap-2 pt-1" novalidate>
+                        <label for="newsletter-email" class="sr-only">E-posta adresiniz</label>
+                        <input type="email" id="newsletter-email" required autocomplete="email" placeholder="E-posta adresiniz" class="px-4 py-2.5 rounded-xl bg-cream/10 border border-cream/15 text-sm text-white placeholder-cream/40 focus:outline-none focus:border-gold">
+                        <label class="flex items-start gap-2 text-[11px] text-cream/65 leading-relaxed">
+                            <input type="checkbox" id="newsletter-consent" class="mt-0.5 w-3.5 h-3.5 accent-[#C5A059] shrink-0">
+                            <span>Ticari elektronik ileti almayı kabul ediyorum. <a href="/kvkk" target="_blank" class="underline hover:text-white">Aydınlatma Metni</a></span>
+                        </label>
+                        <p id="newsletter-msg" class="hidden text-[11px]" role="status"></p>
+                        <button type="submit" class="py-2.5 rounded-xl bg-gold text-forest-dark font-bold text-xs uppercase tracking-wider hover:bg-gold-light transition">Abone Ol</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="pt-8 space-y-4 text-xs text-cream/50">
+                <nav aria-label="Yasal sayfalar" class="flex flex-wrap gap-x-5 gap-y-2">
+                    <a href="/kvkk" class="hover:text-gold-light">KVKK Aydınlatma Metni</a>
+                    <a href="/gizlilik-cerez" class="hover:text-gold-light">Gizlilik ve Çerez Politikası</a>
+                    <a href="/mesafeli-satis" class="hover:text-gold-light">Ön Bilgilendirme ve Satış Koşulları</a>
+                    <a href="/iade-iptal" class="hover:text-gold-light">İptal, İade ve Teslimat</a>
+                </nav>
+                {{FOOTER_COMPANY}}
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
+                    <p>© {{YEAR}} VÉLORK COFFEE. Tüm hakları saklıdır.</p>
+                    <p class="tracking-widest uppercase text-[10px] text-gold/70">The Art of Blending</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 10. SİPARİŞ LİSTESİ ÇEKMECESİ -->
+    <div id="cart-overlay" class="fixed inset-0 bg-espresso/60 z-50 hidden transition-opacity duration-300 opacity-0"></div>
+
+    <aside id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true"
+           class="fixed top-0 right-0 h-full w-full max-w-md bg-cream-light shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col border-l border-forest/15 invisible">
+
+        <div class="px-6 py-5 bg-forest text-cream flex items-center justify-between border-b border-gold/25">
+            <div class="flex items-center gap-2.5">
+                <i data-lucide="shopping-bag" class="w-5 h-5 text-gold-light"></i>
+                <div>
+                    <h2 id="cart-title" class="font-serif text-xl font-bold leading-none">Sipariş Listem</h2>
+                    <p class="text-[11px] text-cream/70 mt-1">Listeniz WhatsApp'a mesaj olarak gider</p>
+                </div>
+            </div>
+            <button id="close-cart-btn" aria-label="Sipariş listesini kapat" class="p-2 rounded-xl hover:bg-cream/10 text-cream transition"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+
+        <div id="shipping-bar" class="hidden px-6 py-3 bg-cream border-b border-forest/10">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+                <span id="shipping-status-text" class="font-medium text-forest"></span>
+                <span id="shipping-percent" class="font-bold text-gold-dark">%0</span>
+            </div>
+            <div class="w-full h-1.5 bg-forest/10 rounded-full overflow-hidden"><div id="shipping-progress-bar" class="h-full bg-forest transition-all duration-300 rounded-full" style="width:0%"></div></div>
+        </div>
+
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+        <div id="cart-footer" class="p-6 bg-cream border-t border-forest/15 space-y-4 hidden">
+            <div class="space-y-2.5 bg-white/80 p-3.5 rounded-2xl border border-forest/10">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-forest flex items-center gap-1.5"><i data-lucide="user-check" class="w-3.5 h-3.5 text-gold-dark"></i> Teslimat bilgileri (isteğe bağlı)</p>
+                <label for="customer-name" class="sr-only">Adınız soyadınız</label>
+                <input type="text" id="customer-name" autocomplete="name" placeholder="Adınız soyadınız" class="field-sm">
+                <label for="customer-address" class="sr-only">İl, ilçe ve adres</label>
+                <input type="text" id="customer-address" autocomplete="street-address" placeholder="İl / ilçe ve teslimat adresiniz" class="field-sm">
+                <p class="text-[11px] text-espresso/60 leading-relaxed">Bu bilgiler yalnızca WhatsApp mesajınızı hazırlamak için kullanılır, bu sitenin sunucusunda saklanmaz. <a href="/kvkk" target="_blank" class="underline hover:text-forest">Aydınlatma Metni</a></p>
+            </div>
+
+            <div id="price-summary" class="hidden space-y-1.5 text-sm">
+                <div class="flex justify-between text-espresso/75"><span>Ara toplam</span><span id="cart-subtotal">0 TL</span></div>
+                <div class="flex justify-between text-espresso/75"><span>Kargo</span><span id="cart-shipping" class="font-medium text-forest">—</span></div>
+                <div class="flex justify-between text-base font-bold text-forest pt-2 border-t border-forest/10"><span>Genel toplam</span><span id="cart-total">0 TL</span></div>
+                <p id="price-note" class="text-[11px] text-espresso/60"></p>
+            </div>
+            <p id="no-price-note" class="text-xs text-espresso/70 leading-relaxed bg-gold/10 border border-gold/30 rounded-xl p-3">Fiyat ve stok bilgisi WhatsApp'ta size iletilir; ödeme bu sitede alınmaz.</p>
+
+            <div class="space-y-2.5">
+                <button type="button" id="checkout-btn" class="w-full py-3.5 px-4 rounded-xl bg-forest text-cream hover:bg-forest-light transition font-semibold text-sm flex items-center justify-center gap-2 shadow-lg">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-gold-light"></i>
+                    <span>Listeyi WhatsApp'ta Gönder</span>
+                </button>
+                {{TRENDYOL_CART}}
+            </div>
+        </div>
+    </aside>
+
+    <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[55] pointer-events-none" role="status" aria-live="polite"></div>
+
+    <noscript><p style="position:fixed;bottom:0;left:0;right:0;background:#133022;color:#F5F0E6;padding:12px;text-align:center;font:14px sans-serif">Ürün listesi ve sipariş listesi için JavaScript gereklidir. Sipariş için WhatsApp: {{PHONE}}</p></noscript>
+
+    <script src="/js/config.js"></script>
+    <script src="/js/seed.js"></script>
+    <script src="/js/store.js"></script>
+    <script src="/js/icons.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
